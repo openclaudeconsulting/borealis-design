@@ -936,6 +936,15 @@
     .aurora-blob, .marquee, .reticle::before, .reticle::after { animation: none !important; }
     html { scroll-behavior: auto; }
   }
+  /* Nav has seven links since "Notary" was added: tighten it on tablet widths
+     so the row never runs past the viewport. */
+  @media (min-width: 768px) and (max-width: 899px) {
+    #nav .gap-8 { gap: 16px; }
+    #nav .btn-ghost { display: none; }
+  }
+  @media (min-width: 900px) and (max-width: 1099px) {
+    #nav .gap-8 { gap: 20px; }
+  }
 </style>
 
 <!-- Precompiled Tailwind loaded after the base styles so utilities (e.g. `hidden`,
@@ -967,6 +976,7 @@
       <a href="#process" class="hover:text-white transition">Process</a>
       <a href="#work" class="hover:text-white transition">Work</a>
       <a href="/converter/" class="hover:text-white transition">Roam</a>
+      <a href="/mobile-notary-sarasota/" class="hover:text-white transition">Notary</a>
       <a href="#contact" class="hover:text-white transition">Contact</a>
     </div>
 
@@ -1012,8 +1022,12 @@
         <span><span class="num">05</span>Roam</span>
         <svg class="arrow" width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a></li>
+      <li><a href="/mobile-notary-sarasota/" class="mobile-nav-link">
+        <span><span class="num">06</span>Notary</span>
+        <svg class="arrow" width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a></li>
       <li><a href="#contact" class="mobile-nav-link">
-        <span><span class="num">06</span>Contact</span>
+        <span><span class="num">07</span>Contact</span>
         <svg class="arrow" width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a></li>
     </ul>
@@ -1195,6 +1209,30 @@
           <li class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-[var(--aurora-2)]"></span> Type &amp; color systems</li>
           <li class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-[var(--aurora-3)]"></span> Brand voice &amp; guidelines</li>
         </ul>
+      </article>
+
+      <!-- NOTARY (local service, Sarasota). Worded as launching soon until the
+           Florida notary commission is active; see /mobile-notary-sarasota/. -->
+      <article id="notary" class="reveal glass-card p-8 md:p-10 md:col-span-2">
+        <div class="flex items-start justify-between mb-8">
+          <div class="icon-frame">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 20h16M6 16l9-9 3 3-9 9H6v-3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="text-xs tracking-[0.3em] text-[var(--muted)]">SARASOTA / NOTARY</span>
+        </div>
+        <h3 class="text-3xl md:text-4xl font-semibold tracking-tight mb-4">A notary who comes to you.</h3>
+        <p class="text-[var(--muted)] leading-relaxed mb-8">
+          Mobile notary service for Sarasota, FL. Home, office or job site, by appointment. Launching soon: our Florida notary commission is in process, and booking opens as soon as it's active.
+        </p>
+        <ul class="text-sm text-[var(--muted)] space-y-2 mb-8">
+          <li class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-[var(--aurora-1)]"></span> $10 per notarized signature</li>
+          <li class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-[var(--aurora-2)]"></span> Flat travel fee, quoted up front</li>
+          <li class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-[var(--aurora-3)]"></span> Affidavits, powers of attorney, title &amp; construction paperwork</li>
+        </ul>
+        <a href="/mobile-notary-sarasota/" class="btn-ghost text-sm" style="padding: 10px 18px;">
+          See the notary page
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
       </article>
     </div>
   </div>
